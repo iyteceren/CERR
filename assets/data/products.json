@@ -1,0 +1,114 @@
+[
+  {
+    "id": "neurolens",
+    "name": "NeuroLens",
+    "category": "AI",
+    "price": 1299,
+    "image": "assets/images/neurolens.png",
+    "description": "Yapay zekâ destekli artırılmış gerçeklik gözlüğü. Gördüğün her şeyi anında analiz eder, çevirir ve sana yol gösterir.",
+    "features": [
+      "48 saat pil ömrü",
+      "Gerçek zamanlı çeviri",
+      "Yapay zekâ asistanı",
+      "AR navigasyon"
+    ]
+  },
+  {
+    "id": "mindband",
+    "name": "MindBand",
+    "category": "Wearable",
+    "price": 349,
+    "image": "assets/images/mindband.png",
+    "description": "Odaklanma ve uyku kalitesini gerçek zamanlı takip eden akıllı bant. Zihnini dinler, en verimli anını yakalar.",
+    "features": [
+      "7 gün pil ömrü",
+      "Odaklanma skoru",
+      "Uyku evresi analizi",
+      "Sessiz titreşimli uyarı"
+    ]
+  },
+  {
+    "id": "homebot",
+    "name": "HomeBot X",
+    "category": "Home",
+    "price": 2499,
+    "image": "assets/images/homebot.png",
+    "description": "Evinin her köşesini öğrenen, günlük işlerini senin yerine yapan ev yardımcısı robot.",
+    "features": [
+      "Oda haritalama",
+      "Sesli komut desteği",
+      "Otomatik şarj istasyonu",
+      "Evcil hayvan modu"
+    ]
+  },
+  {
+    "id": "ecopod",
+    "name": "EcoPod",
+    "category": "Home",
+    "price": 189,
+    "image": "assets/images/ecopod.png",
+    "description": "Evde bitki yetiştiren, ışık ve suyu otomatik ayarlayan akıllı yetiştirme kapsülü.",
+    "features": [
+      "Otomatik sulama",
+      "Akıllı LED büyüme ışığı",
+      "Nem ve sıcaklık sensörü",
+      "Uygulama ile takip"
+    ]
+  },
+  {
+    "id": "aurabuds",
+    "name": "AuraBuds",
+    "category": "AI",
+    "price": 279,
+    "image": "assets/images/aurabuds.png",
+    "description": "Bulunduğun ortama göre ses profilini otomatik değiştiren akıllı kulaklık.",
+    "features": [
+      "Ortam algılama",
+      "Aktif gürültü engelleme",
+      "36 saat toplam pil",
+      "Anlık dil çevirisi"
+    ]
+  },
+  {
+    "id": "dreambed",
+    "name": "DreamBed",
+    "category": "Home",
+    "price": 3599,
+    "image": "assets/images/dreambed.png",
+    "description": "Uyku evrene göre sıcaklığını, sertliğini ve ışığını otomatik ayarlayan akıllı yatak.",
+    "features": [
+      "Otomatik sıcaklık ayarı",
+      "Uyku evresi izleme",
+      "Akıllı alarm titreşimi",
+      "Horlama algılama"
+    ]
+  },
+  {
+    "id": "voltbike",
+    "name": "VoltBike",
+    "category": "Mobility",
+    "price": 1899,
+    "image": "assets/images/voltbike.png",
+    "description": "Sürüş enerjisiyle kendini şarj eden, şehir içi ulaşım için tasarlanmış akıllı bisiklet.",
+    "features": [
+      "Kendi kendine şarj",
+      "80 km menzil",
+      "Hırsızlık önleme alarmı",
+      "Uygulama ile rota takibi"
+    ]
+  },
+  {
+    "id": "thermowear",
+    "name": "ThermoWear",
+    "category": "Wearable",
+    "price": 459,
+    "image": "assets/images/thermowear.png",
+    "description": "Vücut sıcaklığına göre kendini otomatik ısıtan veya soğutan akıllı kıyafet.",
+    "features": [
+      "Otomatik ısı dengesi",
+      "Yıkanabilir elektronik",
+      "12 saat aktif ısıtma",
+      "Uygulamadan sıcaklık ayarı"
+    ]
+  }
+]
